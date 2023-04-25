@@ -2,12 +2,13 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+
+
 ## Song
 
 * A logged in user may add or remove a song from their Playlist, removing or adding it to the list of the Playlist without causing a refresh/redirect.
 
-  * `PUT /api/playlist/:id`
-  * `DELETE /api/playlist/:id`
+  * `PUT /api/playlist/:playlistId/:songId`
 
 
 ## Likes
