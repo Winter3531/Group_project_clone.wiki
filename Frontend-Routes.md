@@ -24,7 +24,7 @@ This page displays a signup form.
 
 
 ### Logged out
-## This page displays a side bar with a link to the home page, search page, your library, creating a playlist, and liked songs. Upon clicking a link\
+This page displays a side bar with a link to the home page, search page, your library, creating a playlist, and liked songs. Upon clicking a link\
 that requires credentials, the user will be prompted to log in. At the top, there is a nav bar with the option to sign up or log in. The body of the page will display recently created playlists. 
 
 * `GET /`
