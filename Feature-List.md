@@ -1,6 +1,6 @@
 # MVP List
 
-FauxSpotifyClone, a Spotify clone, is a website for users to listen to music, search for new music and artists to listen to and create/ view custom playlists.
+FauxSpotiphy, a Spotify clone, is a website for users to listen to music, search for new music and artists to listen to and create/ view custom playlists.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
@@ -8,33 +8,29 @@ FauxSpotifyClone, a Spotify clone, is a website for users to listen to music, se
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (such as liking/following content and creating playlists).
 * Logged in users are directed to their profile page which displays their playlists.
-* Logged out users are directed to a page displaying most played songs/artists.
-*****************************
+* Logged out users are directed to a page displaying most added songs and recently created playlists.
 
-## 2. FauxTweets
+## 2. Playlists
 
-* Logged in users can post fauxtweets.
-* Logged in users can edit and delete their own fauxtweets.
-* All users can view a sampling of the most recent fauxtweets.
+* Logged in users can create playlists.
+* Logged in users can edit and delete their own playlists.
+* All users can view a sampling of the most recent playlists.
 
-## 3. FauxComments
+## 3. Like/Follow
 
-* Logged in users can post fauxcomments on fauxtweets.
-* Logged in users can edit and delete their own fauxcomments.
-* All users can view fauxcomments on fauxtweets.
+* Logged in users can like songs, albums and playlists or follow artists.
+* Logged in users can edit and delete their own likes.
+* All users can see how many users have liked a song, album, artist or playlist.
 
-## 4. FauxLikes
+## 4. Music player
 
-* Logged in users can fauxlike fauxtweets and fauxcomments.
-* Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
+* Logged in users can listen to playlists while moving through app.
 
-## 5. FauxTags
+## 5. Search
 
-* Logged in users can add fauxtags to their fauxtweets.
-* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+* Logged in users can search for a song, album, artist or playlist.
 
 ## 6. Bonus Features
 
-* Display a list of recent commonly used fauxtags.
-* Users can search for other users to view all of their fauxtweets.
+* Logged in users can select shuffle which will randomly play the songs in a playlist.
+* Users can view the explore page which will show songs and artists selected randomly or based on popularity.
