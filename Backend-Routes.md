@@ -279,7 +279,7 @@ Returns the details of a playlist specified by its id.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/playlist/:playlistId
+  * URL: /api/playlists/:playlistId
   * Body: none
 
 * Successful Response
@@ -325,7 +325,7 @@ Creates and returns a new Playlist.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/playlist
+  * URL: /api/playlists
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -379,7 +379,7 @@ Deletes an existing Playlist.
 * Require proper authorization: Playlist must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/playlist/:playlistId
+  * URL: /api/playlists/:playlistId
   * Body: none
 
 * Successful Response
@@ -415,7 +415,7 @@ Updates and returns an existing Playlist.
 * Require proper authorization: Playlist must belong to the current user
 * Request
   * Method: PUT
-  * URL: /api/playlist/:playlistId
+  * URL: /api/playlists/:playlistId
   * Headers:
     * Content-Type: application/json
   * Body:
