@@ -21,28 +21,25 @@ This page displays a signup form.
 ## `/`
 
 ### Logged in:
-
+This page displays a side bar with links to the home page, search page, your library, creating a playlist, your liked songs, and your playlists that you've created. The top displays your user information. The body of the page is music that you have recently listened to. 
 
 ### Logged out
-This page displays a side bar with a link to the home page, search page, your library, creating a playlist, and liked songs. Upon clicking a link\
-that requires credentials, the user will be prompted to log in. At the top, there is a nav bar with the option to sign up or log in. The body of the page will display recently created playlists. 
+This page displays a side bar with a link to the home page, search page, your library, creating a playlist, and liked songs. Upon clicking a link that requires credentials, the user will be prompted to log in. At the top, there is a nav bar with the option to sign up or log in. The body of the page will display recently created playlists. 
 
 * `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+## `/collection`
 
-* `POST /fauxtweets`
+This page displays the users playlists
 
-## `/fauxtweets/:id`
+* `POST /playlist`
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+## `/playlist/:id`
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+This page displays individual Playlist with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Playlist, this page also displays an update and delete button.  Logged in users can like the Playlist.
+
+* `GET /playlist/:id`
+* `POST /playlist/:id/likes`
+* `DELETE /playlist/:id/like`
+
