@@ -305,7 +305,7 @@ Returns the details of a playlist specified by its id.
     }
     ```
 
-* Error response: Couldn't find a Spot with the specified id
+* Error response: Couldn't find a Playlist with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -313,7 +313,7 @@ Returns the details of a playlist specified by its id.
 
     ```json
     {
-      "message": "Spot couldn't be found",
+      "message": "Playlist couldn't be found",
       "statusCode": 404
     }
     ```
@@ -331,7 +331,7 @@ Creates and returns a new Playlist.
   * Body:
 
     ```json
-    {=
+    {
       "name": "Playlist Name Goes Here"
     }
     ```
@@ -395,7 +395,7 @@ Deletes an existing Playlist.
     }
     ```
 
-* Error response: Couldn't find a Spot with the specified id
+* Error response: Couldn't find a Playlist with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -436,7 +436,7 @@ Updates and returns an existing Playlist.
     {
       "id": 1,
       "ownerId": 1,
-      "name": "Playlist Name",
+      "name": "Name of playlist",
       "song_num": 0, 
       "playlist_len": "0 mins",
       "likes": 3,
