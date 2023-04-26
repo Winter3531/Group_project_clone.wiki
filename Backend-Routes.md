@@ -242,9 +242,9 @@ user's information.
     ```
 ## Playlists
 
-### Get all Playlists
+### Get all Current User's Playlists
 
-Returns all the playlist.
+Returns all the playlist of the current user.
 
 * Require Authentication: true
 * Request
