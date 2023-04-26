@@ -35,11 +35,11 @@ This page displays the users playlists
 
 * `POST /playlist`
 
-## `/playlist/:id`
+## `/playlists/:playlistId`
 
 This page displays individual Playlist with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Playlist, this page also displays an update and delete button.  Logged in users can like the Playlist.
 
-* `GET /playlist/:id`
-* `POST /playlist/:id/likes`
-* `DELETE /playlist/:id/like`
+* `GET /playlists/:playlistId`
+* `POST /playlists/:playlistId/likes`
+* `DELETE /playlists/:playlistId/likes`
 
