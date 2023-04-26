@@ -300,6 +300,17 @@ Returns the details of a playlist specified by its id.
           "likes": 3,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
+          "Songs": [{
+                     "Id": 1, 
+                     "song_name": "Whatever",
+                     "song_length": "3 min 2 sec",
+                     "artist_id": 1,
+                     "album_id": 1,
+            }],
+          "owner": {
+                    "id": 1, 
+                    "name": "Dean" 
+             }
         }
       ]
     }
