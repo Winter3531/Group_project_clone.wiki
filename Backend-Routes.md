@@ -485,7 +485,7 @@ Updates and returns an existing Playlist.
     }
     ```
 
-##Likes
+## Likes
  
 ### Add a new Like
 
