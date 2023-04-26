@@ -33,13 +33,16 @@ This page displays a side bar with a link to the home page, search page, your li
 
 This page displays the users playlists
 
-* `POST /playlist`
+* `POST /playlists`
 
 ## `/playlists/:playlistId`
 
-This page displays individual Playlist with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Playlist, this page also displays an update and delete button.  Logged in users can like the Playlist.
+This page displays individual Playlist with associated Likes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Playlist, this page also displays an update and delete button.  Logged in users can like the Playlist.
 
 * `GET /playlists/:playlistId`
 * `POST /playlists/:playlistId/likes`
 * `DELETE /playlists/:playlistId/likes`
 
+## `/songs/`
+
+This page displays all the songs.
