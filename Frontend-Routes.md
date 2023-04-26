@@ -46,3 +46,11 @@ This page displays individual Playlist with associated Likes, as well as a navig
 ## `/songs/`
 
 This page displays all the songs.
+
+* `GET /songs`
+
+## `/songs/:songId`
+
+* `POST /songs/:songId`
+* `PUT /songs/:songId`
+* DELETE /songs/:songId`
