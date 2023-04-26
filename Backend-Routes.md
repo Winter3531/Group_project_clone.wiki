@@ -484,3 +484,59 @@ Updates and returns an existing Playlist.
       "statusCode": 404
     }
     ```
+
+##Likes
+ 
+### Add a new Like
+
+Add and remove Likes for songs, albums, artists, playlists and other users.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/playlists
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Playlist Name Goes Here"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "ownerId": 1,
+      "name": "Playlist Name",
+      "song_num": 0, 
+      "playlist_len": "0 mins",
+      "likes": 3,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": [
+        "Playlist name is required",
+      ]
+    }
+    ```
+
