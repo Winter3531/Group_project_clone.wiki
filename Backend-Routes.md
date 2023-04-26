@@ -489,12 +489,12 @@ Updates and returns an existing Playlist.
  
 ### Add a new Like
 
-Add and remove Likes for songs, albums, artists, playlists and other users.
+Add and remove Likes for playlists.
 
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/playlists
+  * URL: /api/playlists/:playlistId/likes
   * Headers:
     * Content-Type: application/json
   * Body:
