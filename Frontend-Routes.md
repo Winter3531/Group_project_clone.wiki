@@ -53,4 +53,4 @@ This page displays all the songs.
 
 * `POST /songs/:songId`
 * `PUT /songs/:songId`
-* DELETE /songs/:songId`
+* `DELETE /songs/:songId`
