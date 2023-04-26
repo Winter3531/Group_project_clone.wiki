@@ -486,57 +486,55 @@ Updates and returns an existing Playlist.
     ```
 
 ## Likes
- 
-### Add a new Like
 
-Add and remove Likes for playlists.
+### Add and remove Likes for playlists.
 
-* Require Authentication: true
-* Request
   * Method: POST
-  * URL: /api/playlists/:playlistId/likes
-  * Headers:
-    * Content-Type: application/json
-  * Body:
+  * /api/playlists/:playlistId/likes
+  * Method: DELETE
+  * /api/playlists/:playlistId/likes
 
-    ```json
-    {
-      "name": "Playlist Name Goes Here"
-    }
-    ```
 
-* Successful Response
-  * Status Code: 201
-  * Headers:
-    * Content-Type: application/json
-  * Body:
+### Add and remove Likes for users.
 
-    ```json
-    {
-      "id": 1,
-      "ownerId": 1,
-      "name": "Playlist Name",
-      "song_num": 0, 
-      "playlist_len": "0 mins",
-      "likes": 3,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
-    }
-    ```
+  * Method: POST
+  * /api/users/:userId/likes
+  * Method: DELETE
+  * /api/users/:userId/likes
 
-* Error Response: Body validation error
-  * Status Code: 400
-  * Headers:
-    * Content-Type: application/json
-  * Body:
+## Songs
 
-    ```json
-    {
-      "message": "Validation Error",
-      "statusCode": 400,
-      "errors": [
-        "Playlist name is required",
-      ]
-    }
-    ```
+### Add, update, read and delete a song.
+
+  * Method: GET
+  * /api/songs
+
+  * Method: POST
+  * /api/songs
+
+  * Method: PUT
+  * /api/songs/:songId
+
+  * Method: DELETE
+  * /api/songs/:songId
+
+
+## Search
+
+### Search for specific song, playlist or user
+
+  * Method: GET
+  * /api/search
+
+## Music Player
+
+### Play music continuously through all windows.
+
+  * Method: GET
+  * /api/music_player
+
+
+
+
+
 
