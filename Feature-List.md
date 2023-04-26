@@ -10,10 +10,11 @@ FauxSpotiphy, a Spotify clone, is a website for users to listen to music, search
 * Logged in users are directed to their profile page which displays their playlists.
 * Logged out users are directed to a page displaying most added songs and recently created playlists.
 
-## 1. Friend another user 
+## 1. Songs
 
-* Logged in users can follow/unfollow other users.
-* All users can see how many followers a user has.
+* Logged in users can add songs.
+* Logged in users can update and delete their own songs.
+* All users can view a sampling of the most an artists songs.
 
 ## 2. Playlists
 
@@ -23,9 +24,9 @@ FauxSpotiphy, a Spotify clone, is a website for users to listen to music, search
 
 ## 3. Like
 
-* Logged in users can like songs, albums and playlists or artists.
-* Logged in users can edit and delete their own likes.
-* All users can see how many users have liked a song, album, artist or playlist.
+* Logged in users can like playlists or users.
+* Logged in users can delete their own likes.
+* All users can see how many users have liked a playlist or user.
 
 ## 4. Music player
 
