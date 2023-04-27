@@ -31,7 +31,7 @@ This page displays a side bar with a link to the home page, search page, your li
 
 ## `/collection/playlists`
 
-### This page displays the users playlists
+This page displays the users playlists
 
 * `POST /playlists`
 
@@ -43,14 +43,14 @@ This page displays individual Playlist with associated Likes, as well as a navig
 * `POST /playlists/:playlistId/likes`
 * `DELETE /playlists/:playlistId/likes`
 
-## `/songs/`
+## `/collection/tracks`
 
-This page displays all the songs.
+This page displays all the songs a user has produced.
 
 * `GET /songs`
 
 ## `/songs/:songId`
 
-* `POST /songs/:songId`
+* `POST /songs`
 * `PUT /songs/:songId`
 * `DELETE /songs/:songId`
