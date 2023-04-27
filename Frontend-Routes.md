@@ -64,3 +64,9 @@ On another users page a user will be able to view their playlists and users they
 * `GET /users/:userId`
 * `POST /users/:userId/likes`
 * `DELETE /users/:userId/likes`
+
+## `/search`
+
+A user will be able to search for songs, users, albums and playlists.
+
+* `GET /playlists`
