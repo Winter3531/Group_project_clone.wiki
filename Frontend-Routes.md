@@ -57,10 +57,10 @@ A user can add, edit delete and view all of their songs.
 * `PUT /songs/:songId`
 * `DELETE /songs/:songId`
 
-## '/users/:userId'
+## `/users/:userId`
 
 On another users page a user will be able to view their playlists and users they are following
 
-* 'GET /users/:userId'
+* `GET /users/:userId`
 * `POST /users/:userId/likes`
 * `DELETE /users/:userId/likes`
