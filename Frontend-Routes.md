@@ -29,9 +29,9 @@ This page displays a side bar with a link to the home page, search page, your li
 * `GET /`
 
 
-## `/collection`
+## `/collection/playlists`
 
-This page displays the users playlists
+   *This page displays the users playlists
 
 * `POST /playlists`
 
