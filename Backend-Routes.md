@@ -555,12 +555,73 @@ Updates and returns an existing Playlist.
     }
     ```
 
-### Add and remove Likes for users.
+### Follow a user.
 
+* Require Authentication: true
+* Request
   * Method: POST
-  * /api/users/:userId/likes
+  * URL: /api/users/:userId/likes
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "type": "user"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "likes": {
+        "id": 1,
+        "type": "user",
+        "like_Id": 1
+      }
+    }
+    ```
+
+  ### Unfollow a user.
+ 
+
+* Require Authentication: true
+* Require proper authorization: Follow must belong to the current user.
+* Request
   * Method: DELETE
-  * /api/users/:userId/likes
+  * URL: /api/users/:userId/likes
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+   ```json
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  ```
+
+* Error response: Couldn't find a follow with the specified id.
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ``` json
+    {
+      "message": "User follow couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ## Songs
 
