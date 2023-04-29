@@ -487,12 +487,69 @@ Updates and returns an existing Playlist.
 
 ## Likes
 
-### Add and remove Likes for playlists.
+### Add a like for playlists.
 
+* Require Authentication: true
+* Request
   * Method: POST
-  * /api/playlists/:playlistId/likes
-  * Method: DELETE
-  * /api/playlists/:playlistId/likes
+  * URL: /api/playlists/:playlistId/likes
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "type": "playlist"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "likes": {
+        "id": 1,
+        "type": "Playlist",
+        "like_Id": 1
+      }
+    }
+    ```
+
+  ### Remove a playlist like.
+ 
+
+  Require Authentication: true
+  Require proper authorization: Like must belong to the current user
+  Request
+  Method: DELETE
+  URL: /api/playlists/:playlistId/likes
+  Body: none
+
+  Successful Response
+  Status Code: 200
+  Headers:
+  Content-Type: application/json
+  Body:
+
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  Error response: Couldn't find a like with the specified id
+  Status Code: 404
+  Headers:
+  Content-Type: application/json
+  Body:
+
+  {
+    "message": "Playlist like couldn't be found",
+    "statusCode": 404
+  }
+  
 
 
 ### Add and remove Likes for users.
@@ -523,7 +580,7 @@ Updates and returns an existing Playlist.
 
 ### Search for specific song, playlist or user
 
-  * Method: GET
+  * Method: PUT
   * /api/search
 
 ## Music Player
