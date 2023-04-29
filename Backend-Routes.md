@@ -992,29 +992,3 @@ Return albums filtered by query parameters.
       ]
     }
     ```
-
-## Music Player
-
-### Play music continuously through all windows.
-
-* Require Authentication: true
-* Request
-  * Method: GET
-  * URL: /api/music_player
-  * Body: none
-
-* Successful Response when there is a logged in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "song": {
-        "id": 1,
-        "song_name": "Name of the song",
-        "song_length": "3 min 20 sec",
-      }
-    }
-    ```
