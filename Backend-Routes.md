@@ -676,11 +676,13 @@ Returns the details of an album specified by its id.
       "Album": [
         {
           "id": 1,
-          "ownerId": 1,
-          "name": "Playlist Name",
-          "song_num": 5, 
-          "playlist_len": "10 min 14 sec",
-          "likes": 3,
+          "artist_name": {
+                          "id": 1,
+                          "artist_name": "Dean"
+                         }
+          "album_name": "Album Name",
+          "year_recorded": 2017,
+          "album_len": "10 min 14 sec",
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
           "Songs": [{
@@ -690,16 +692,12 @@ Returns the details of an album specified by its id.
                      "artist_id": 1,
                      "album_id": 1,
             }],
-          "owner": {
-                    "id": 1, 
-                    "name": "Dean" 
-             }
         }
       ]
     }
     ```
 
-* Error response: Couldn't find a Playlist with the specified id
+* Error response: Couldn't find an album with the specified id.
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -707,26 +705,27 @@ Returns the details of an album specified by its id.
 
     ```json
     {
-      "message": "Playlist couldn't be found",
+      "message": "Album couldn't be found",
       "statusCode": 404
     }
     ```
 
-### Create a Playlist
+### Create an Album
 
-Creates and returns a new Playlist.
+Creates and returns a new Album.
 
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/playlists
+  * URL: /api/albums
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "name": "Playlist Name Goes Here"
+      "name": "Album Name Goes Here"
+      "year_recorded": 2017
     }
     ```
 
@@ -735,17 +734,30 @@ Creates and returns a new Playlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-
+    
     ```json
     {
-      "id": 1,
-      "ownerId": 1,
-      "name": "Playlist Name",
-      "song_num": 0, 
-      "playlist_len": "0 mins",
-      "likes": 3,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "Album": [
+        {
+          "id": 1,
+          "artist_name": {
+                          "id": 1,
+                          "artist_name": "Dean"
+                         }
+          "album_name": "Album Name",
+          "year_recorded": 2017,
+          "album_len": "10 min 14 sec",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+          "Songs": [{
+                     "Id": 1, 
+                     "song_name": "Whatever",
+                     "song_length": "3 min 2 sec",
+                     "artist_id": 1,
+                     "album_id": 1,
+            }],
+        }
+      ]
     }
     ```
 
@@ -760,20 +772,21 @@ Creates and returns a new Playlist.
       "message": "Validation Error",
       "statusCode": 400,
       "errors": [
-        "Playlist name is required",
+        "Album name is required",
+        "Year recorded is required"
       ]
     }
     ```
 
-### Delete a Playlist
+### Delete an Album
 
-Deletes an existing Playlist.
+Deletes an existing Album.
 
 * Require Authentication: true
-* Require proper authorization: Playlist must belong to the current user
+* Require proper authorization: Album must belong to the current user.
 * Request
   * Method: DELETE
-  * URL: /api/playlists/:playlistId
+  * URL: /api/album/:albumId
   * Body: none
 
 * Successful Response
@@ -789,7 +802,7 @@ Deletes an existing Playlist.
     }
     ```
 
-* Error response: Couldn't find a Playlist with the specified id
+* Error response: Couldn't find an album with the specified id.
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -797,26 +810,27 @@ Deletes an existing Playlist.
 
     ```json
     {
-      "message": "Playlist couldn't be found",
+      "message": "Album couldn't be found",
       "statusCode": 404
     }
     ```
-### Edit a Playlist
 
-Updates and returns an existing Playlist.
+### Edit an Album
+
+Updates and returns an existing Ablum.
 
 * Require Authentication: true
-* Require proper authorization: Playlist must belong to the current user
+* Require proper authorization: Album must belong to the current user
 * Request
   * Method: PUT
-  * URL: /api/playlists/:playlistId
+  * URL: /api/albums/:albumsId
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-     "name": "Name of playlist"
+     "name": "Name of album"
     }
     ```
 
@@ -828,14 +842,27 @@ Updates and returns an existing Playlist.
 
     ```json
     {
-      "id": 1,
-      "ownerId": 1,
-      "name": "Name of playlist",
-      "song_num": 0, 
-      "playlist_len": "0 mins",
-      "likes": 3,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "Album": [
+        {
+          "id": 1,
+          "artist_name": {
+                          "id": 1,
+                          "artist_name": "Dean"
+                         }
+          "album_name": "Album Name",
+          "year_recorded": 2017,
+          "album_len": "10 min 14 sec",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+          "Songs": [{
+                     "Id": 1, 
+                     "song_name": "Whatever",
+                     "song_length": "3 min 2 sec",
+                     "artist_id": 1,
+                     "album_id": 1,
+            }],
+        }
+      ]
     }
     ```
 
@@ -850,12 +877,12 @@ Updates and returns an existing Playlist.
       "message": "Validation Error",
       "statusCode": 400,
       "errors": [
-        "Playlist Name is required",
+        "Album Name is required",
       ]
     }
     ```
 
-* Error response: Couldn't find a Playlist with the specified id
+* Error response: Couldn't find an Album with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -863,22 +890,47 @@ Updates and returns an existing Playlist.
 
     ```json
     {
-      "message": "Playlist couldn't be found",
+      "message": "Album couldn't be found",
       "statusCode": 404
     }
     ```
 
-### Add, update, read and delete a song.
+## Songs
 
-  * Method: POST
-  * /api/songs
+### Remove a song from an album
 
-  * Method: PUT
-  * /api/songs/:songId
-
+* Require Authentication: true
+* Require proper authorization: Song must belong to the current user.
+* Request
   * Method: DELETE
-  * /api/songs/:songId
+  * URL: /api/songs/:songId
+  * Body: none
 
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a song with the specified id.
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Song couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ## Search
 
