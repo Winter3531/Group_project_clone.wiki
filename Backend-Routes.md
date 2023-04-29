@@ -569,7 +569,7 @@ Updates and returns an existing Playlist.
     ```json
     {
       "type": "user",,
-
+      "like_id": 1
     }
     ```
 
