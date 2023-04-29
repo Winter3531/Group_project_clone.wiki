@@ -625,6 +625,145 @@ Updates and returns an existing Playlist.
     }
     ```
 
+### Add a like for Songs.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/songs/:songId/likes
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "type": "song",
+      "like_id": 1
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "likes": {
+        "id": 1,
+        "type": "song",
+        "like_id": 1
+      }
+    }
+    ```
+
+  ### Remove a song like.
+ 
+
+* Require Authentication: true
+* Require proper authorization: Like must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/songs/:songId/likes
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+   ```json
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  ```
+
+* Error response: Couldn't find a like with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ``` json
+    {
+      "message": "Song like couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Add a like for Album.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/albums/:albumId/likes
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "type": "album",
+      "like_id": 1
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "likes": {
+        "id": 1,
+        "type": "album",
+        "like_id": 1
+      }
+    }
+    ```
+
+  ### Remove an album like.
+ 
+
+* Require Authentication: true
+* Require proper authorization: Like must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/albums/:albumId/likes
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+   ```json
+  {
+    "message": "Successfully deleted",
+    "statusCode": 200
+  }
+  ```
+
+* Error response: Couldn't find a like with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ``` json
+    {
+      "message": "Album like couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
 ## Album
 
 ### Get all Current User's Albums.
