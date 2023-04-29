@@ -1,4 +1,4 @@
-
+```javascript
 {
     users: {
         1: {
@@ -28,7 +28,7 @@
         
     }
 }
-
+```
 
 # Example Redux State
 
