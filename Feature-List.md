@@ -12,9 +12,9 @@ Spotipy, a Spotify clone, is a website for users to listen to music, search for 
 
 ## 1. Albums
 
-* Logged in users can add songs.
-* Logged in users can update and delete their own songs.
-* All users can view a sampling of the most an artists songs.
+* Logged in users can add albums.
+* Logged in users can update and delete their own albums.
+* All users can view a sampling of the most an artists alumbs.
 
 ## 2. Playlists
 
