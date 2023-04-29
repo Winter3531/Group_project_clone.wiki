@@ -1,3 +1,35 @@
+
+{
+    users: {
+        1: {
+            id: 1,
+            username: "Demo",
+            email: "demo@aa.io"
+        }
+    },
+    albums: {
+        1: {
+            id: 1,
+            album_name: "Spotipy Singles",
+            year_recorded: 2023,
+            album_length: "25min 38sec",
+            Songs: [
+                {
+                    // song Info
+                }
+            ],
+            artist_info: {
+                user_id: 1,
+                artist_name: "Artist Name"
+            }
+        }
+    },
+    playlists: {
+        
+    }
+}
+
+
 # Example Redux State
 
 ```javascript
