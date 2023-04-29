@@ -1,6 +1,6 @@
 # MVP List
 
-FauxSpotiphy, a Spotify clone, is a website for users to listen to music, search for new music and artists to listen to and create/ view custom playlists.
+Spotipy, a Spotify clone, is a website for users to listen to music, search for new music and artists to listen to and create/ view custom playlists.
 
 ## 0. New account creation, log in, log out, and guest/demo login
 
