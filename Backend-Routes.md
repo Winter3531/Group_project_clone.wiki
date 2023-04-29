@@ -499,7 +499,8 @@ Updates and returns an existing Playlist.
 
     ```json
     {
-      "type": "playlist"
+      "type": "Playlist",
+      "like_id": 1
     }
     ```
 
@@ -514,7 +515,7 @@ Updates and returns an existing Playlist.
       "likes": {
         "id": 1,
         "type": "Playlist",
-        "like_Id": 1
+        "like_id": 1
       }
     }
     ```
@@ -567,7 +568,8 @@ Updates and returns an existing Playlist.
 
     ```json
     {
-      "type": "user"
+      "type": "user",,
+
     }
     ```
 
