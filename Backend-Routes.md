@@ -625,10 +625,250 @@ Updates and returns an existing Playlist.
 
 ## Songs
 
-### Add, update, read and delete a song.
+### Get all Current User's Songs
 
+Returns all the playlist of the current user.
+
+* Require Authentication: true
+* Request
   * Method: GET
-  * /api/songs
+  * URL: /api/session/playlists
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Playlist": [
+        {
+          "id": 1,
+          "ownerId": 1,
+          "name": "Playlist Name",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
+      ]
+    }
+    ```
+
+### Get details of a Playlist from an id
+
+Returns the details of a playlist specified by its id.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/playlists/:playlistId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Playlist": [
+        {
+          "id": 1,
+          "ownerId": 1,
+          "name": "Playlist Name",
+          "song_num": 5, 
+          "playlist_len": "10 min 14 sec",
+          "likes": 3,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+          "Songs": [{
+                     "Id": 1, 
+                     "song_name": "Whatever",
+                     "song_length": "3 min 2 sec",
+                     "artist_id": 1,
+                     "album_id": 1,
+            }],
+          "owner": {
+                    "id": 1, 
+                    "name": "Dean" 
+             }
+        }
+      ]
+    }
+    ```
+
+* Error response: Couldn't find a Playlist with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Playlist couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Create a Playlist
+
+Creates and returns a new Playlist.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/playlists
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "name": "Playlist Name Goes Here"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "ownerId": 1,
+      "name": "Playlist Name",
+      "song_num": 0, 
+      "playlist_len": "0 mins",
+      "likes": 3,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": [
+        "Playlist name is required",
+      ]
+    }
+    ```
+
+### Delete a Playlist
+
+Deletes an existing Playlist.
+
+* Require Authentication: true
+* Require proper authorization: Playlist must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/playlists/:playlistId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a Playlist with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Playlist couldn't be found",
+      "statusCode": 404
+    }
+    ```
+### Edit a Playlist
+
+Updates and returns an existing Playlist.
+
+* Require Authentication: true
+* Require proper authorization: Playlist must belong to the current user
+* Request
+  * Method: PUT
+  * URL: /api/playlists/:playlistId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+     "name": "Name of playlist"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "ownerId": 1,
+      "name": "Name of playlist",
+      "song_num": 0, 
+      "playlist_len": "0 mins",
+      "likes": 3,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36"
+    }
+    ```
+
+* Error Response: Body validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": [
+        "Playlist Name is required",
+      ]
+    }
+    ```
+
+* Error response: Couldn't find a Playlist with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Playlist couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+### Add, update, read and delete a song.
 
   * Method: POST
   * /api/songs
