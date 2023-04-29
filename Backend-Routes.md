@@ -932,22 +932,89 @@ Updates and returns an existing Ablum.
     }
     ```
 
-## Search
+## Add Query Filters to Get All Albums
 
-### Search for specific song, playlist or user
+Return albums filtered by query parameters.
 
-  * Method: PUT
-  * /api/search
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/albums
+
+  * Query Parameters
+    * page: integer, minimum: 0, maximum: 10, default: 0
+    * size: integer, minimum: 0, maximum: 20, default: 20
+    * minLength: decimal, optional
+    * maxLength: decimal, optional
+    * yearRecorded: integer, optional, minimum: 0
+    * albumName: string, optional, minimum: 0
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Albums":[
+        {
+          "id": 1,
+          "name": "Album Name",
+          "year_recorded": 2017,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
+        }
+      ],
+      "page": 2,
+      "size": 25
+    }
+    ```
+
+* Error Response: Query parameter validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": [
+        "Page must be greater than or equal to 0",
+        "Size must be greater than or equal to 0",
+        "Maximum length is invalid",
+        "Minimum length is invalid",
+        "Year Recorded must be greater than or equal to 0",
+        "Album Name length must be greater than or equal to 0"
+      ]
+    }
+    ```
 
 ## Music Player
 
 ### Play music continuously through all windows.
 
+* Require Authentication: true
+* Request
   * Method: GET
-  * /api/music_player
+  * URL: /api/music_player
+  * Body: none
 
+* Successful Response when there is a logged in user
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
-
-
-
-
+    ```json
+    {
+      "song": {
+        "id": 1,
+        "song_name": "Name of the song",
+        "song_length": "3 min 20 sec",
+      }
+    }
+    ```
