@@ -38,37 +38,72 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Playlists
 
-### Create FauxTweets
+### Create a Playlist
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to create a new playlist.
+  * When I'm on the `/playlist` page:
+    * I can create a new playlist.
+      * So that I can share my playlist and favorite songs with my friends.
 
-### Viewing FauxTweets
+### Viewing Playlists
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged-in user, I want to be able to view my collection of playlists.
+  * When I'm on the `/collection/playlists` page:
+    * I can view all the playlists I own.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view a specific playlist and its associated songs and likes.
+  * When I'm on the `/playlists/:playlistId` page:
+    * I can view the details of the playlist, as well as the associated songs and likes.
+      
 
-### Updating FauxTweets
+### Updating Playlists
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my playlist by clicking an Edit button associated with the playlist.
+  * When I'm on the `/playlists/:playlistId` pages:
+    * I can click "Edit" to make changes to a playlist I own.
+      * So that I can add and remove songs or change the playlist's name.
 
-### Deleting FauxTweets
+### Deleting Playlists
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my playlist by clicking a Delete button associated with the playlist.
+  * When I'm on the `/playlists/:playlistId` pages:
+    * I can click "Delete" to permanently delete a playlist I own.
+      
+## Albums
+
+### Create an Album
+
+* As a logged-in user, I want to be able to create a new album.
+  * When I'm on the `/albums` page:
+    * I can create a new album.
+      * So that I can share my songs with my friends/fans.
+
+### Viewing albums
+
+* As a logged-in user, I want to be able to view my collection of albums.
+  * When I'm on the `/collection/albums` page:
+    * I can view all the albums I own.
+
+* As a logged-in user, I want to be able to view a specific album and its associated songs and likes.
+  * When I'm on the `/albums/:albumId` page:
+    * I can view the details of the albums, as well as the associated songs and likes.
+      
+
+### Updating albums
+
+* As a logged-in user, I want to be able to edit my albums by clicking an Edit button associated with the albums.
+  * When I'm on the `/albums/:albumId` pages:
+    * I can click "Edit" to make changes to an album I own.
+      * So that I can add and remove songs or change the album's name and the year recorded.
+
+### Deleting albums
+
+* As a logged in user, I want to be able to delete my albums by clicking a Delete button associated with the albums.
+  * When I'm on the `/albums/:albumId` pages:
+    * I can click "Delete" to permanently delete an album I own.
+
+## Likes
+
+
