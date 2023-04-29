@@ -522,35 +522,38 @@ Updates and returns an existing Playlist.
   ### Remove a playlist like.
  
 
-  Require Authentication: true
-  Require proper authorization: Like must belong to the current user
-  Request
-  Method: DELETE
-  URL: /api/playlists/:playlistId/likes
-  Body: none
+* Require Authentication: true
+* Require proper authorization: Like must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: /api/playlists/:playlistId/likes
+  * Body: none
 
-  Successful Response
-  Status Code: 200
-  Headers:
-  Content-Type: application/json
-  Body:
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
+   ```json
   {
     "message": "Successfully deleted",
     "statusCode": 200
   }
-  Error response: Couldn't find a like with the specified id
-  Status Code: 404
-  Headers:
-  Content-Type: application/json
-  Body:
+  ```
 
-  {
-    "message": "Playlist like couldn't be found",
-    "statusCode": 404
-  }
-  
+* Error response: Couldn't find a like with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
+    ``` json
+    {
+      "message": "Playlist like couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Add and remove Likes for users.
 
