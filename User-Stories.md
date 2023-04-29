@@ -106,4 +106,14 @@
 
 ## Likes
 
+### Like a playlist
 
+* As a logged-in user, I want to be able to like a playlist by clicking a Like button associated with the playlist.
+  * When I'm on the `/playlists/:playlistId` pages:
+    * I can click "Like" to like or unlike a playlist.
+
+### Follow a user
+
+* As a logged-in user, I want to be able to follow a user by clicking a Follow button associated with the user.
+  * When I'm on the `/users/:userId` pages:
+    * I can click "Follow" to like or unlike a playlist.
