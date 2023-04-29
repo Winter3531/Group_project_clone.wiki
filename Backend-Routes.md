@@ -623,16 +623,16 @@ Updates and returns an existing Playlist.
     }
     ```
 
-## Songs
+## Album
 
-### Get all Current User's Songs
+### Get all Current User's Albums.
 
-Returns all the playlist of the current user.
+Returns all the albums of the current user.
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/session/playlists
+  * URL: /api/session/albums
   * Body: none
 
 * Successful Response
@@ -643,11 +643,11 @@ Returns all the playlist of the current user.
 
     ```json
     {
-      "Playlist": [
+      "Albums": [
         {
           "id": 1,
-          "ownerId": 1,
-          "name": "Playlist Name",
+          "name": "Album Name",
+          "year_recorded": 2017,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
         }
@@ -655,14 +655,14 @@ Returns all the playlist of the current user.
     }
     ```
 
-### Get details of a Playlist from an id
+### Get details of a Album from an id.
 
-Returns the details of a playlist specified by its id.
+Returns the details of an album specified by its id.
 
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/playlists/:playlistId
+  * URL: /api/albums/:albumId
   * Body: none
 
 * Successful Response
@@ -673,7 +673,7 @@ Returns the details of a playlist specified by its id.
 
     ```json
     {
-      "Playlist": [
+      "Album": [
         {
           "id": 1,
           "ownerId": 1,
