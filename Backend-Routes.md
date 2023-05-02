@@ -249,7 +249,7 @@ Returns all the playlist of the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/session/playlists
+  * URL: /api/playlists/current
   * Body: none
 
 * Successful Response
@@ -773,7 +773,7 @@ Returns all the albums of the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/session/albums
+  * URL: /api/albums/current
   * Body: none
 
 * Successful Response
